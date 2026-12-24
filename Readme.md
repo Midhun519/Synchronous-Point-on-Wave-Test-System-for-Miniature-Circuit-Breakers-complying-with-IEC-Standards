@@ -107,7 +107,7 @@ $$u[k] \propto \sin^2(\theta)$$
 *Figure 5.2: Complete experimental setup displaying the ESP32 microcontroller, ZMPT101B voltage sensor, step-down transformer, and rotary encoder on breadboard.*
 
 ### Real-Time Waveform Output on OLED
-![Sine WavOLED e Output](point wave control.jpeg)
+![Sine WavOLED e Output](point_wave_control.jpeg)
 *Figure 5.3: 0.96" SSD1306 OLED rendering live sinusoidal wave graph with active phase cursor tracking.*
 
 ---
