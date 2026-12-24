@@ -99,7 +99,7 @@ $$u[k] \propto \sin^2(\theta)$$
 ## 🖼️ 5. Hardware Setup & Visualization
 
 ### System Block Diagram Image
-![System Block Diagram](docs/block_diagram.png)
+![System Block Diagram](block_diagram.jpeg)
 *Figure 5.1: Functional block diagram showing hardware telemetry, processing engine, and dual output interfaces.*
 
 ### Physical Hardware Setup
