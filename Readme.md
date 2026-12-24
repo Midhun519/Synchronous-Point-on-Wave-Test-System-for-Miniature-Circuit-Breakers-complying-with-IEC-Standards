@@ -110,6 +110,9 @@ $$u[k] \propto \sin^2(\theta)$$
 ![Sine WavOLED e Output](point_wave_control.jpeg)
 *Figure 5.3: 0.96" SSD1306 OLED rendering live sinusoidal wave graph with active phase cursor tracking.*
 
+### MCB Digital Twin
+![Digital twin modal](image.png)
+
 ---
 
 ## 💻 6. Getting Started
