@@ -152,13 +152,5 @@ This project highlights the efficiency of embedded control systems and digital t
 
 ---
 
-## 👥 Contributors
-
-* **Midhun** - *Department of Electrical and Electronics Engineering (EEE), VIT University*
-* **Tharun** - *Department of Electrical and Electronics Engineering (EEE), VIT University*
-* **Pranav** - *Department of Electrical and Electronics Engineering (EEE), VIT University*
-
----
-
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
