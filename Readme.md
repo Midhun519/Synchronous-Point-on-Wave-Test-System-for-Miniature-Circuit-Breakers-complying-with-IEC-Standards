@@ -112,6 +112,7 @@ $$u[k] \propto \sin^2(\theta)$$
 
 ### MCB Digital Twin
 ![Digital twin modal](image.png)
+![](image.png)
 
 ---
 
