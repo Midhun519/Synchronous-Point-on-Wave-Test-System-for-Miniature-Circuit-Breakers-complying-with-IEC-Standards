@@ -103,7 +103,7 @@ $$u[k] \propto \sin^2(\theta)$$
 *Figure 5.1: Functional block diagram showing hardware telemetry, processing engine, and dual output interfaces.*
 
 ### Physical Hardware Setup
-![Hardware Prototype Setup](docs/hardware_setup.jpg)
+![Hardware Prototype Setup](hardware.jpeg)
 *Figure 5.2: Complete experimental setup displaying the ESP32 microcontroller, ZMPT101B voltage sensor, step-down transformer, and rotary encoder on breadboard.*
 
 ### Real-Time Waveform Output on OLED
